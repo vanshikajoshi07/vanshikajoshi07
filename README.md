@@ -12,7 +12,7 @@ MCA student and full-stack developer. I build web apps with React, Next.js, Node
 
 | Project | What it is | Stack |
 |---|---|---|
-| **LMS – Learning Management System** | Course platform: educators publish video courses, students buy them with Stripe and track their progress | React, Express, MongoDB, Clerk, Stripe, Cloudinary |
+| **SkillsForge** | Learning platform: educators publish video courses, students buy them with Stripe and track their progress | React, Express, MongoDB, Clerk, Stripe, Cloudinary |
 | **Clerk Auth** | Next.js authentication starter with one-click Google sign-in, protected pages and API routes | Next.js 15, Clerk v7, TypeScript, Tailwind |
 
 ### 📫 Reach me
